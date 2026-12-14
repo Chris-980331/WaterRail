@@ -1,0 +1,17 @@
+{
+  "name": "water-rail",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A real-time WebGL 2 railway journey over open water",
+  "scripts": {
+    "build": "node build.cjs",
+    "start": "node serve.cjs",
+    "test": "node verify.cjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.11"
+  }
+}
